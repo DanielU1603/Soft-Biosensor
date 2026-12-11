@@ -1,0 +1,24 @@
+artifact_path: "file:c:/Users/danur/OneDrive - Universidad de los andes/Documentos/Programaci\xF3\
+  n/Soft-Sensor/ml_model_training/mlruns/4/models/m-92b4d89a25bd465b8a0f0c9d971e798e/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.14
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-92b4d89a25bd465b8a0f0c9d971e798e
+model_size_bytes: 5803
+model_uuid: m-92b4d89a25bd465b8a0f0c9d971e798e
+prompts: null
+run_id: 7729cffe7fd74d3fbdcc67e4d62be568
+utc_time_created: '2026-12-09 17:49:07.414113'
